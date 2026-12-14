@@ -668,7 +668,7 @@ APPS = {
 
 
 # Regular expressions
-REGEX_MEDIA_SESSION_STATE = re.compile(r"state=(?P<state>[0-9]+)", re.MULTILINE)
+REGEX_MEDIA_SESSION_STATE = re.compile(r"state=(?:[A-Z_]+\()?(?P<state>[0-9]+)", re.MULTILINE)
 REGEX_WAKE_LOCK_SIZE = re.compile(r"size=(?P<size>[0-9]+)")
 
 # Regular expression patterns
